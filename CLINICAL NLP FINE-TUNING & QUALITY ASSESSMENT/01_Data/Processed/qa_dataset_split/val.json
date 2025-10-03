@@ -1,0 +1,11 @@
+[
+  {
+    "context": "Patient is a 67-year-old male presenting with a 2-day history of intermittent chest pain radiating to the left arm. Denies shortness of breath but reports mild nausea. Vitals stable. ECG shows nonspecific ST changes. Troponins negative. PMH includes hypertension and hyperlipidemia. Differential includes angina vs GERD. Plan: start on aspirin 81mg daily, schedule stress test, continue lisinopril 10mg, and initiate atorvastatin 40mg. Follow-up in cardiology next week.",
+    "question": "Which medications were prescribed to this patient?",
+    "answers": [
+      "aspirin 81mg",
+      "lisinopril 10mg",
+      "atorvastatin 40mg"
+    ]
+  }
+]

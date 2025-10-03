@@ -1,0 +1,15 @@
+id,question,prediction,references,EM,F1
+0,Which medications were prescribed to this patient?,up in cardiology,"atorvastatin 40mg, lisinopril 10mg, aspirin 81mg",0.0,0.0
+1,What is the diagnosis given to this patient?,diabetes diagnosed with type 2 diabetes mellitus plan,"obesity may count as diagnosis, type 2 diabetes mellitus, obesity",0.0,66.66666666666666
+2,Which medication was initiated for this patient?,,tiotropium inhaler,0.0,0.0
+3,What is the diagnosis and which procedure is planned?,appendicitis plan,"laparoscopic appendectomy, appendicitis",0.0,66.66666666666666
+4,Which therapies / medications is the patient continuing post‑PCI?,plan,"atorvastatin 80mg, clopidogrel 75mg, metoprolol succinate 50mg, aspirin 81mg",0.0,0.0
+5,Which new medication is being started?,hydroxychloroquine plan,"folic acid 1mg, methotrexate 15mg",0.0,0.0
+6,What is the prescribed medication for symptom relief?,nausea no visual changes neuro exam normal mri brain ordered,sumatriptan 50mg prn,0.0,0.0
+7,What is the diagnosis and what antibiotic was started?, counselled,"nitrofurantoin 100mg bid, uncomplicated uti",0.0,0.0
+8,Which changes to medications are planned?,plan,"reduce losartan to 25mg, add statin simvastatin 20mg",0.0,0.0
+9,What is the diagnosis and what drug was prescribed?,throat fever and difficulty swallowing exam reveals,"streptococcal pharyngitis, penicillin v 500mg tid",0.0,0.0
+10,What is the diagnosis and what procedure is planned?,started,"nondisplaced femoral neck fracture, surgical fixation",0.0,0.0
+11,Which changes in therapy were made for the patient?,triggers,started on inhaled corticosteroid budesonide 200mcg bid,0.0,0.0
+13,Which antibiotic was started for the foot ulcer?,started,cephalexin 500mg qid,0.0,0.0
+14,What medication is the patient on for hypertension?,encouraged to continue medication and lifestyle changes plan,amlodipine 5mg,0.0,0.0

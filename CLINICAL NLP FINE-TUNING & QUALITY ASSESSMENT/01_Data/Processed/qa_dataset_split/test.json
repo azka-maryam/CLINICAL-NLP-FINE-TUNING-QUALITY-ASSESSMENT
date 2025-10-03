@@ -1,0 +1,17 @@
+[
+  {
+    "context": "41-year-old male presents with sore throat, fever, and difficulty swallowing. Exam reveals enlarged erythematous tonsils with exudates. Rapid strep test positive. No cough. Diagnosed with streptococcal pharyngitis. Prescribed penicillin V 500mg TID x10 days. Advised rest, fluids, and NSAIDs as needed. Return if no improvement in 3 days.",
+    "question": "What is the diagnosis and what drug was prescribed?",
+    "answers": [
+      "streptococcal pharyngitis",
+      "penicillin V 500mg TID"
+    ]
+  },
+  {
+    "context": "34-year-old male with asthma presents with increased wheezing and nocturnal symptoms. Using albuterol inhaler >4 times/day. Exam: expiratory wheezing bilaterally. PEFR decreased. Started on inhaled corticosteroid (budesonide 200mcg BID), advised to avoid triggers, updated asthma action plan provided. Follow-up in 2 weeks. Consider step-up therapy if no improvement.",
+    "question": "Which changes in therapy were made for the patient?",
+    "answers": [
+      "Started on inhaled corticosteroid (budesonide 200mcg BID)"
+    ]
+  }
+]
