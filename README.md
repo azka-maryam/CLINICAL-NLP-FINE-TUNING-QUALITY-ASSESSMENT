@@ -1,4 +1,4 @@
-# 🧠 Clinical NLP Fine-Tuning & Quality Assessment
+#  Clinical NLP Fine-Tuning & Quality Assessment
 
 ## Project Overview
 This project demonstrates the **fine-tuning and evaluation of QA and NER models on synthetic clinical notes**, using **AI-assisted workflows executed in Jupyter Notebook**.  
